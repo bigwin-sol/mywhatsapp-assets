@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <meta name="description" content="Blog WhatsApp — tips, trik, dan panduan WhatsApp terbaru, plus ajakan kenalan langsung lewat WhatsApp." />
-    <meta name="monetag" content="9747a59264f2a63835019392b7ddbcd6" />
+    <meta name="monetag" content="aa23ba53cbc6e1b59cb078b59b5b8d1c" />
     <link rel="icon" href="data:," />
     <title><data:blog.pageTitle/></title>
   <b:include data='blog' name='all-head-content'/>
