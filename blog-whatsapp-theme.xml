@@ -267,6 +267,7 @@
         min-height: 110px;
         display: flex; flex-direction: column; align-items: center; justify-content: center;
         gap: .2rem; padding: 1rem; text-align: center;
+        overflow: hidden;
       }
       .ad-slot .ad-label {
         font-size: .68rem; font-weight: 700; letter-spacing: .14em;
@@ -531,7 +532,17 @@
       <!-- ===== SLOT IKLAN 1 (paling atas, di atas hero) — tempel kode iklan di sini ===== -->
       <div class="ad-slot" id="iklan-atas" role="complementary" aria-label="Ruang iklan">
         <span class="ad-label">Iklan</span>
-        <span class="ad-hint">Space iklan 728 × 90 — tempat menempel kode iklan nanti</span>
+        <!-- Iklan Adsterra Banner 728x90 (unit 728x90_1) -->
+        <script>
+          atOptions = {
+            'key' : 'a187bc1e04519a66f8dcb24bbb680bb7',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://brijmohan.org/22/a187bc1e04519a66f8dcb24bbb680bb7"></script>
       </div>
     </div>
 
@@ -578,7 +589,17 @@
       <!-- ===== SLOT IKLAN 2 (di bawah hitung mundur) — tempel kode iklan di sini ===== -->
       <div class="ad-slot" id="iklan-tengah" role="complementary" aria-label="Ruang iklan">
         <span class="ad-label">Iklan</span>
-        <span class="ad-hint">Space iklan 728 × 90 — tempat menempel kode iklan nanti</span>
+        <!-- Iklan Adsterra Banner 728x90 (unit 728x90_1) -->
+        <script>
+          atOptions = {
+            'key' : 'a187bc1e04519a66f8dcb24bbb680bb7',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://brijmohan.org/22/a187bc1e04519a66f8dcb24bbb680bb7"></script>
       </div>
       <section class="block" id="artikel">
         <div class="sec-head">
