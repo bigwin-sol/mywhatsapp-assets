@@ -2198,5 +2198,31 @@
 </b:widget>
 </b:section>
 </div>
+
+    <!-- Deteksi negara via IP (ipapi.co) — menyempurnakan auto-translate: kalau bahasa negara IP berbeda dari bahasa perangkat, alihkan ke bahasa negara IP. Tidak mengubah skrip translate yang sudah ada; kalau ipapi.co tidak terjangkau, halaman tetap memakai bahasa perangkat. -->
+    <script>
+    (function () {
+      try {
+        if (localStorage.getItem("wa-lang")) return;
+        if (!window.fetch) return;
+        var MAP = { MX: "es", ES: "es", AR: "es", CO: "es", CL: "es", PE: "es", VE: "es", UY: "es", PY: "es", BO: "es", EC: "es", GT: "es", CU: "es", DO: "es", HN: "es", SV: "es", NI: "es", CR: "es", PA: "es", BR: "pt", PT: "pt", US: "en", GB: "en", CA: "en", AU: "en", NZ: "en", IE: "en", FR: "fr", DE: "de", AT: "de", IT: "it", NL: "nl" };
+        fetch("https://ipapi.co/json/")
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (data) {
+            if (!data) return;
+            var country = (data.country_code || data.country || "").toUpperCase();
+            var lang = MAP[country];
+            if (!lang || lang === "id") return;
+            var sel = document.getElementById("langSelect");
+            if (!sel || !sel.querySelector('option[value="' + lang + '"]')) return;
+            if (sel.value === lang) return;
+            try { localStorage.setItem("wa-lang", lang); } catch (e) {}
+            sel.value = lang;
+            sel.dispatchEvent(new Event("change", { bubbles: true }));
+          })
+          .catch(function () {});
+      } catch (e) {}
+    })();
+    </script>
 </body>
 </html>
